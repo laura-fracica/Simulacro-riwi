@@ -3,10 +3,8 @@
 :root {
   --color-bg: #0F1720;
   --color-surface: #1A2535;
-  --color-surface-hover: #223044;
   --color-footer: #131D2A;
   --color-accent: #FFB347;
-  --color-accent-hover: #F5A332;
   --color-text: #FFFFFF;
   --color-muted: #94A3B8;
   --color-on-accent: #0F1720;
@@ -292,7 +290,7 @@ ul {
   line-height: 1.65;
 }
 
-/* NOSOTROS & ILUSTRACIÓN */
+
 .section-text .btn {
   margin-top: 24px;
 }
@@ -369,7 +367,7 @@ ul {
   margin-top: 4px;
 }
 
-/* PREGUNTAS FRECUENTES & NEWSLETTER */
+
 .faq-list {
   border-top: 1px solid var(--border-input);
   border-bottom: 1px solid var(--border-input);
@@ -441,7 +439,7 @@ ul {
   max-width: 400px;
 }
 
-/* OPINIONES */
+
 .testimonials-grid {
   display: grid;
   grid-template-columns: 1fr;
