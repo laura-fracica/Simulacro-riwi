@@ -1,335 +1,227 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Altura Cowork — Espacios que impulsan tu forma de trabajar</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css"/>
-
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Altura Cowork | Espacios de coworking en Medellín</title>
+  <meta name="description" content="Altura Cowork: escritorios flexibles, oficinas privadas y salas de reunión en El Poblado, Laureles y Envigado, Medellín.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-  <!--------------- NAVBAR --------------->
-  <header id="inicio" class="navbar">
-    <div class="container navbar-content">
-      <a href="#inicio" class="logo">
-        <span class="logo-main">Altura</span>
-        <span class="logo-sub">Cowork</span>
-      </a>
+  <header class="site-header" id="home">
+    <div class="container header-inner">
+      <a class="logo" href="#home">Altura <small>Cowork</small></a>
 
-      <nav class="nav-links" aria-label="Navegación principal">
-        <a href="#inicio">Inicio</a>
-        <a href="#nosotros">Nosotros</a>
-        <a href="#espacios">Espacios</a>
-        <a href="#preguntas">Preguntas</a>
-        <a href="#opiniones">Opiniones</a>
-        <a href="#precios">Precios</a>
+      <input class="menu-toggle visually-hidden" type="checkbox" id="menu-toggle">
+      <label class="menu-button" for="menu-toggle">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        Menú
+      </label>
+
+      <nav class="main-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="#home">Inicio</a></li>
+          <li><a href="#about">Nosotros</a></li>
+          <li><a href="#spaces">Espacios</a></li>
+          <li><a href="#faq">Preguntas</a></li>
+          <li><a href="#testimonials">Opiniones</a></li>
+          <li><a href="#pricing">Precios</a></li>
+        </ul>
       </nav>
     </div>
   </header>
 
   <main>
-   
-    <section class="hero">
-      <div class="container hero-content">
-        <h1 class="hero-title">
-          <span class="text-accent">Espacios que impulsan</span>
-          <span>tu forma de trabajar</span>
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <h1 class="hero-title" id="hero-title">
+          <span class="hero-title-accent">Espacios que impulsan</span>
+          <span class="hero-title-white">tu forma de trabajar</span>
         </h1>
-
-        <p class="hero-description">
-          Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca sin preocuparse por nada más.
-        </p>
-
-        <form class="inline-form" action="#" method="post">
-          <input
-            type="email"
-            name="email"
-            placeholder="tucorreo@ejemplo.com"
-            aria-label="Correo electrónico para reservar visita"
-            required
-          />
-          <button type="submit" class="btn btn-primary">Reservar visita</button>
+        <p class="hero-text">Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca sin preocuparse por nada más.</p>
+        <form class="email-form" action="#home">
+          <label class="visually-hidden" for="hero-email">Correo electrónico</label>
+          <input class="email-input" type="email" id="hero-email" name="email" placeholder="tucorreo@ejemplo.com" required autocomplete="email">
+          <button class="btn-primary" type="submit">Reservar visita</button>
+          <p class="field-error">Escribe un correo válido, por ejemplo nombre@dominio.com.</p>
         </form>
       </div>
     </section>
 
-        <!----------NOSOTROS -->
-    <section id="nosotros" class="section">
-      <div class="container grid-two-cols items-center">
-        <div class="section-text">
-          <span class="badge">Nosotros</span>
-          <h2 class="section-title">Un lugar pensado para concentrarte y conectar</h2>
-          <p class="section-description">
-            Tenemos tres sedes en El Poblado, Laureles y Envigado con internet de fibra, café de origen y comunidad. Llegas con tu portátil y nosotros nos encargamos del resto.
-          </p>
-          <a href="#espacios" class="btn btn-primary">Ver espacios →</a>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container split">
+        <div class="split-text">
+          <span class="tag">Nosotros</span>
+          <h2 class="section-title" id="about-title">Un lugar pensado para concentrarte y conectar</h2>
+          <p class="section-text">Tenemos tres sedes en El Poblado, Laureles y Envigado con internet de fibra, café de origen y comunidad. Llegas con tu portátil y nosotros nos encargamos del resto.</p>
+          <a class="btn-primary" href="#spaces">Ver espacios <span aria-hidden="true">→</span></a>
         </div>
-
-        <div class="illustration-wrapper">
-          <div class="illustration-card">
-            <img
-              src="./css/assets/img/coworking.png"
-              alt="Espacio de trabajo en Altura Cowork"
-              class="nosotros-img"
-            />
-          </div>
-        </div>
+        <img class="about-image" src="./css/assets/img/coworking.png" width="600" height="460" alt="Dos personas trabajando con sus portátiles en una mesa de coworking" loading="lazy">
       </div>
     </section>
 
-    <!----------------------ESPACIOS -->
-    <section id="espacios" class="section">
-      <div class="container grid-two-cols items-start">
-        <div class="section-text">
-          <span class="badge">Espacios</span>
-          <h2 class="section-title">Planes para cada etapa de tu equipo</h2>
-          <p class="section-description">
-            Freelancers, startups y equipos remotos ya trabajan con nosotros todos los días.
-          </p>
+    <section class="section" id="spaces" aria-labelledby="spaces-title">
+      <div class="container split">
+        <div class="split-text">
+          <span class="tag">Espacios</span>
+          <h2 class="section-title" id="spaces-title">Planes para cada etapa de tu equipo</h2>
+          <p class="section-text">Freelancers, startups y equipos remotos ya trabajan con nosotros todos los días.</p>
         </div>
-
-
-        <div class="spaces-list">
-          <article class="space-card">
-            <div class="icon-circle" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                <rect x="3" y="4" width="18" height="12" rx="2" />
-                <path d="M8 20h8M12 16v4" />
-              </svg>
+        <ul class="space-list">
+          <li class="space-card">
+            <span class="icon-circle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
+            <div>
+              <h3 class="card-title">Escritorio flexible</h3>
+              <p class="card-text">Elige cualquier puesto libre y trabaja el día que quieras.</p>
             </div>
-            <div class="space-info">
-              <h3>Escritorio flexible</h3>
-              <p>Elige cualquier puesto libre y trabaja el día que quieras.</p>
+          </li>
+          <li class="space-card">
+            <span class="icon-circle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></svg></span>
+            <div>
+              <h3 class="card-title">Oficina privada</h3>
+              <p class="card-text">Un espacio cerrado para tu equipo, con llave y mobiliario incluido.</p>
             </div>
-          </article>
-
-          <article class="space-card">
-            <div class="icon-circle" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                <circle cx="7.5" cy="15.5" r="4.5" />
-                <path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3" />
-              </svg>
+          </li>
+          <li class="space-card">
+            <span class="icon-circle"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+            <div>
+              <h3 class="card-title">Salas de reunión</h3>
+              <p class="card-text">Resérvalas por horas, con pantalla y videollamada listas.</p>
             </div>
-            <div class="space-info">
-              <h3>Oficina privada</h3>
-              <p>Un espacio cerrado para tu equipo, con llave y mobiliario incluido.</p>
-            </div>
-          </article>
-
-          <article class="space-card">
-            <div class="icon-circle" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-                <circle cx="9" cy="7" r="4" />
-                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
-              </svg>
-            </div>
-            <div class="space-info">
-              <h3>Salas de reunión</h3>
-              <p>Resérvalas por horas, con pantalla y videollamada listas.</p>
-            </div>
-          </article>
-        </div>
+          </li>
+        </ul>
       </div>
     </section>
 
-   
-    <section id="preguntas" class="section">
-      <div class="container grid-two-cols items-start">
-        <div class="faq-column">
-          <h2 class="section-title-sm">Preguntas frecuentes</h2>
-
-          <div class="faq-list">
-            <details class="faq-item">
-              <summary class="faq-question">
-                <span>¿Puedo visitar antes de pagar?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </summary>
-              <p class="faq-answer">
-                Sí, agenda un recorrido gratuito en cualquiera de nuestras sedes y prueba un día de trabajo sin compromiso.
-              </p>
-            </details>
-
-            <details class="faq-item">
-              <summary class="faq-question">
-                <span>¿Qué incluye la membresía?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </summary>
-              <p class="faq-answer">
-                Internet simétrico de alta velocidad, café de origen ilimitado, cabinas para llamadas, limpieza diaria y acceso a eventos de comunidad.
-              </p>
-            </details>
-
-            <details class="faq-item">
-              <summary class="faq-question">
-                <span>¿Puedo cambiar de plan?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </summary>
-              <p class="faq-answer">
-                Por supuesto. Puedes escalar o ajustar tu membresía al inicio de cada ciclo mensual según el crecimiento de tu equipo.
-              </p>
-            </details>
-          </div>
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container split">
+        <div class="faq">
+          <h2 class="section-title" id="faq-title">Preguntas frecuentes</h2>
+          <details class="faq-item">
+            <summary>¿Puedo visitar antes de pagar?</summary>
+            <p>Sí. Reserva una visita gratis y trabaja un día completo con nosotros.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Qué incluye la membresía?</summary>
+            <p>Internet, café, impresión básica, lockers y acceso a eventos de la comunidad.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Puedo cambiar de plan?</summary>
+            <p>Claro. Puedes subir o bajar de plan cada mes sin penalidad.</p>
+          </details>
         </div>
-
-        <div class="newsletter-column">
+        <div class="newsletter">
           <h3 class="newsletter-title">¿Quieres conocer Altura?</h3>
-          <p class="newsletter-description">
-            Suscríbete a nuestro boletín y recibe eventos, promociones y novedades de la comunidad.
-          </p>
-
-          <form class="inline-form inline-form-left" action="#" method="post">
-            <input
-              type="email"
-              name="newsletter_email"
-              placeholder="tucorreo@ejemplo.com"
-              aria-label="Correo electrónico para boletín"
-              required
-            />
-            <button type="submit" class="btn btn-primary">Suscribirme</button>
+          <p class="section-text">Suscríbete a nuestro boletín y recibe eventos, promociones y novedades de la comunidad.</p>
+          <form class="email-form" action="#faq">
+            <label class="visually-hidden" for="newsletter-email">Correo electrónico</label>
+            <input class="email-input" type="email" id="newsletter-email" name="email" placeholder="tucorreo@ejemplo.com" required autocomplete="email">
+            <button class="btn-primary" type="submit">Suscribirme</button>
+            <p class="field-error">Escribe un correo válido, por ejemplo nombre@dominio.com.</p>
           </form>
         </div>
       </div>
     </section>
 
-    
-    <section id="opiniones" class="section">
+    <section class="section" id="testimonials" aria-labelledby="testimonials-title">
       <div class="container">
-        <span class="badge">Opiniones</span>
-        <h2 class="section-title">Lo que dice nuestra comunidad</h2>
-
-        <div class="testimonials-grid">
-          <article class="testimonial-card testimonial-featured">
-            <div class="testimonial-header">
-              <div class="avatar avatar-dark">LM</div>
-              <div>
-                <h3 class="author-name">Laura Mejía</h3>
-                <p class="author-role">Diseñadora freelance</p>
-              </div>
-            </div>
-            <p class="testimonial-quote">
-              "Desde que trabajo en Altura soy el doble de productiva. Y el café es buenísimo."
-            </p>
+        <header class="section-head">
+          <span class="tag">Opiniones</span>
+          <h2 class="section-title" id="testimonials-title">Lo que dice nuestra comunidad</h2>
+        </header>
+        <div class="testimonial-track">
+          <article class="testimonial-card" id="testimonial-1">
+            <figure>
+              <figcaption class="testimonial-author">
+                <span class="avatar" aria-hidden="true">LM</span>
+                <span class="author-info"><strong>Laura Mejía</strong> Diseñadora freelance</span>
+              </figcaption>
+              <blockquote><p>“Desde que trabajo en Altura soy el doble de productiva. Y el café es buenísimo.”</p></blockquote>
+            </figure>
           </article>
-
-          <article class="testimonial-card">
-            <div class="testimonial-header">
-              <div class="avatar avatar-accent">AC</div>
-              <div>
-                <h3 class="author-name">Andrés Cardona</h3>
-                <p class="author-role">CEO de una startup</p>
-              </div>
-            </div>
-            <p class="testimonial-quote">
-              "Pasamos de tres a doce personas sin cambiar de oficina. Crecieron con nosotros."
-            </p>
+          <article class="testimonial-card" id="testimonial-2">
+            <figure>
+              <figcaption class="testimonial-author">
+                <span class="avatar" aria-hidden="true">AC</span>
+                <span class="author-info"><strong>Andrés Cardona</strong> CEO de una startup</span>
+              </figcaption>
+              <blockquote><p>“Pasamos de tres a doce personas sin cambiar de oficina. Crecieron con nosotros.”</p></blockquote>
+            </figure>
           </article>
-
-          <article class="testimonial-card">
-            <div class="testimonial-header">
-              <div class="avatar avatar-accent">SR</div>
-              <div>
-                <h3 class="author-name">Sofía Rendón</h3>
-                <p class="author-role">Desarrolladora remota</p>
-              </div>
-            </div>
-            <p class="testimonial-quote">
-              "Encontré una comunidad increíble. Ya no trabajo sola desde la casa."
-            </p>
+          <article class="testimonial-card" id="testimonial-3">
+            <figure>
+              <figcaption class="testimonial-author">
+                <span class="avatar" aria-hidden="true">SR</span>
+                <span class="author-info"><strong>Sofía Rendón</strong> Desarrolladora remota</span>
+              </figcaption>
+              <blockquote><p>“Encontré una comunidad increíble. Ya no trabajo sola desde la casa.”</p></blockquote>
+            </figure>
           </article>
         </div>
+        <nav class="carousel-dots" aria-label="Indicadores de opiniones">
+          <a href="#testimonial-1" aria-label="Ver opinión 1">1</a>
+          <a href="#testimonial-2" aria-label="Ver opinión 2">2</a>
+          <a href="#testimonial-3" aria-label="Ver opinión 3">3</a>
+        </nav>
       </div>
     </section>
 
-   
-    <section id="precios" class="section">
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
       <div class="container">
-        <div class="section-header-center">
-          <span class="badge">Precios</span>
-          <h2 class="section-title">Elige el plan que se ajusta a ti</h2>
-        </div>
-
-        <div class="pricing-grid">
-          <!-- Plan Flexible -->
-          <article class="pricing-card">
-            <div>
-              <h3 class="plan-name">Flexible</h3>
-              <div class="plan-price">
-                <span class="price-amount">$350.000</span>
-                <span class="price-period">COP / mes</span>
-              </div>
-
-              <ul class="plan-features">
-                <li>✓ 10 días al mes</li>
-                <li>✓ Internet y café incluidos</li>
-                <li>✓ Acceso a las 3 sedes</li>
-              </ul>
-            </div>
-
-            <a href="#inicio" class="btn btn-outline btn-full">Quiero este plan</a>
-          </article>
-
-
-          <article class="pricing-card pricing-featured">
-            <div>
-              <div class="plan-header-featured">
-                <h3 class="plan-name">Equipo</h3>
-                <span class="plan-tag">Más elegido</span>
-              </div>
-
-              <div class="plan-price">
-                <span class="price-amount">$1.200.000</span>
-                <span class="price-period">COP / mes</span>
-              </div>
-
-              <ul class="plan-features">
-                <li>✓ Oficina privada para 4 personas</li>
-                <li>✓ 10 horas de sala de reunión</li>
-                <li>✓ Dirección comercial</li>
-              </ul>
-            </div>
-
-            <a href="#inicio" class="btn btn-dark btn-full">Quiero este plan</a>
-          </article>
-
-
-          <article class="pricing-card">
-            <div>
-              <h3 class="plan-name">Empresa</h3>
-              <div class="plan-price">
-                <span class="price-amount">$2.500.000</span>
-                <span class="price-period">COP / mes</span>
-              </div>
-
-              <ul class="plan-features">
-                <li>✓ Piso privado para 10 personas</li>
-                <li>✓ Salas de reunión ilimitadas</li>
-                <li>✓ Soporte prioritario</li>
-              </ul>
-            </div>
-
-            <a href="#inicio" class="btn btn-outline btn-full">Quiero este plan</a>
-          </article>
-        </div>
+        <header class="section-head section-head-center">
+          <span class="tag">Precios</span>
+          <h2 class="section-title" id="pricing-title">Elige el plan que se ajusta a ti</h2>
+        </header>
+        <ul class="pricing-grid">
+          <li class="pricing-card">
+            <h3 class="card-title">Flexible</h3>
+            <p class="price"><strong>$350.000</strong> <span>COP / mes</span></p>
+            <ul class="feature-list">
+              <li>10 días al mes</li>
+              <li>Internet y café incluidos</li>
+              <li>Acceso a las 3 sedes</li>
+            </ul>
+            <a class="btn-outline" href="#faq">Quiero este plan</a>
+          </li>
+          <li class="pricing-card pricing-card-featured">
+            <h3 class="card-title">Equipo <span class="badge">Más elegido</span></h3>
+            <p class="price"><strong>$1.200.000</strong> <span>COP / mes</span></p>
+            <ul class="feature-list">
+              <li>Oficina privada para 4 personas</li>
+              <li>10 horas de sala de reunión</li>
+              <li>Dirección comercial</li>
+            </ul>
+            <a class="btn-dark" href="#faq">Quiero este plan</a>
+          </li>
+          <li class="pricing-card">
+            <h3 class="card-title">Empresa</h3>
+            <p class="price"><strong>$2.500.000</strong> <span>COP / mes</span></p>
+            <ul class="feature-list">
+              <li>Piso privado para 10 personas</li>
+              <li>Salas de reunión ilimitadas</li>
+              <li>Soporte prioritario</li>
+            </ul>
+            <a class="btn-outline" href="#faq">Quiero este plan</a>
+          </li>
+        </ul>
       </div>
     </section>
   </main>
 
- 
-  <footer class="footer">
-    <div class="container footer-content">
-      <p class="copyright">© 2026 Altura Cowork. Todos los derechos reservados.</p>
-
-      <nav class="footer-links" aria-label="Navegación del pie de página">
-        <a href="#nosotros">Nosotros</a>
-        <a href="#espacios">Espacios</a>
-        <a href="#opiniones">Opiniones</a>
-        <a href="#inicio">Volver arriba ↑</a>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Altura Cowork. Todos los derechos reservados.</p>
+      <nav aria-label="Pie de página">
+        <ul class="footer-links">
+          <li><a href="#about">Nosotros</a></li>
+          <li><a href="#spaces">Espacios</a></li>
+          <li><a href="#testimonials">Opiniones</a></li>
+          <li><a href="#home">Volver arriba <span aria-hidden="true">↑</span></a></li>
+        </ul>
       </nav>
     </div>
   </footer>
